@@ -1,0 +1,72 @@
+[
+  {
+    "id": "0399d7bd-b395-4e34-a9c6-f7656d958d71",
+    "name": "Lab Komputer 1",
+    "icon": "monitor",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "5d2866e4-1027-4f12-99ae-db2e017058a6",
+    "name": "Lab Biologi",
+    "icon": "microscope",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "e1db9be1-55f9-43a7-bfbd-ff91ca0bfc32",
+    "name": "Lab Kimia",
+    "icon": "flask",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "8ae28d94-426c-4c5e-9c6a-c46c65dfab0c",
+    "name": "Ruang Guru",
+    "icon": "presentation",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "4cd0f65d-b678-42df-8258-f3a8771974cb",
+    "name": "Ruang Tata Usaha",
+    "icon": "archive",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "7e9c2409-8161-45f2-8f77-bb9cf47b700e",
+    "name": "Ruang Sapras",
+    "icon": "warehouse",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "d3ae4701-bf30-41ee-8361-fa587239eb73",
+    "name": "Gudang A",
+    "icon": "package",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "11d28f98-de76-4d80-b0d2-dda244cd987e",
+    "name": "Gudang Olahraga",
+    "icon": "dumbbell",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "79be18cf-7207-4f88-8663-5a19cfc2de15",
+    "name": "Aula",
+    "icon": "users",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  },
+  {
+    "id": "44c03d89-6650-455e-927f-f647e6765048",
+    "name": "Perpustakaan",
+    "icon": "book",
+    "createdAt": "2026-09-23T14:16:34.283Z",
+    "updatedAt": "2026-09-23T14:16:34.283Z"
+  }
+]

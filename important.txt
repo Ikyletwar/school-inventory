@@ -1,0 +1,6 @@
+Folder proyek  : D:\school-inventory
+Database nanti : inventaris_sekolah
+Tabel          : items (13 baris seed)
+User MySQL     : root
+Password MySQL : (kosong, default Laragon)
+URL Web        : http://localhost:3000
